@@ -1,0 +1,15 @@
+<form
+  action="upload.php"
+  method="POST"
+  enctype="multipart/form-data">
+
+  <!-- multiple="multiple" দিলে একসাথে অনেক file select করা যাবে -->
+  <input
+    type="file"
+    name="images[]"
+    multiple="multiple"
+    accept="image/jpeg,image/png">
+
+  <button type="submit">Upload করুন</button>
+
+</form>
